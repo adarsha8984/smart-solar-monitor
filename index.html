@@ -1,1 +1,406 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Solar Monitor</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<!-- HEADER -->
+<div class="header">
+    <div>
+        <div class="brand-small">SMART SOLAR MONITOR</div>
+        <div class="brand-name">My Solar Plant ☀️</div>
+    </div>
+    <div class="online">● ONLINE</div>
+</div>
+
+<!-- ================= HOME PAGE ================= -->
+<div class="page active" id="home">
+
+    <div class="hero">
+        <div class="row">
+            <div>
+                <div class="card-title">CURRENT SOLAR POWER</div>
+                <div class="hero-power">3.42 <small style="font-size:11px">kW</small></div>
+            </div>
+            <div class="hero-icon">☀️</div>
+        </div>
+
+        <div class="row" style="margin-top:15px">
+            <div>
+                <div class="small">Today's Generation</div>
+                <b style="font-size:11px">18.6 kWh</b>
+            </div>
+            <div style="text-align:right">
+                <div class="small">Total Generation</div>
+                <b style="font-size:11px">4,286 kWh</b>
+            </div>
+        </div>
+    </div>
+
+    <div class="grid2">
+
+        <div class="card">
+            <div class="card-title">🔋 BATTERY</div>
+            <div class="card-value green">86%</div>
+            <div class="small">52.4 V · Charging</div>
+            <div class="progress">
+                <div class="progress-fill" style="width:86%"></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-title">⚡ GRID</div>
+            <div class="card-value blue">238 V</div>
+            <div class="small">50.1 Hz · Available</div>
+        </div>
+
+        <div class="card">
+            <div class="card-title">🏠 HOME LOAD</div>
+            <div class="card-value orange">1.28 kW</div>
+            <div class="small">Today's use: 9.4 kWh</div>
+        </div>
+
+        <div class="card">
+    <div class="card-title">☀️ TOTAL GENERATION</div>
+    <div class="card-value green">18.6 kWh</div>
+    <div class="small">Today's Energy Generated</div>
+</div>
+
+    </div>
+
+    <!-- ENERGY FLOW -->
+    <div class="section-title">Energy Flow</div>
+
+    <div class="card">
+        <div class="flow-row">
+            <span class="green">☀️ Solar</span>
+            <b>3.42 kW</b>
+        </div>
+
+        <div class="flow-row">
+            <span class="orange">🏠 Home</span>
+            <b>1.28 kW</b>
+        </div>
+
+        <div class="flow-row">
+            <span class="green">🔋 Battery</span>
+            <b>+1.65 kW</b>
+        </div>
+
+        <div class="flow-row">
+            <span class="blue">⚡ Grid</span>
+            <b>0.49 kW</b>
+        </div>
+    </div>
+
+    <!-- POWER CHART -->
+    <div class="section-title">Today's Power</div>
+
+    <div class="chart-card">
+        <div class="row">
+            <div class="small">Power Generation</div>
+            <div class="green" style="font-size:10px">Today</div>
+        </div>
+
+        <div class="chart">
+            <div class="bar" style="height:12%"></div>
+            <div class="bar" style="height:28%"></div>
+            <div class="bar" style="height:48%"></div>
+            <div class="bar" style="height:65%"></div>
+            <div class="bar" style="height:78%"></div>
+            <div class="bar" style="height:68%"></div>
+            <div class="bar" style="height:49%"></div>
+            <div class="bar" style="height:40%"></div>
+            <div class="bar" style="height:27%"></div>
+            <div class="bar" style="height:15%"></div>
+        </div>
+
+        <div class="chart-labels">
+            <span>6AM</span>
+            <span>9AM</span>
+            <span>12PM</span>
+            <span>3PM</span>
+            <span>6PM</span>
+        </div>
+    </div>
+
+</div>
+
+<!-- ================= SOLAR PAGE ================= -->
+<div class="page" id="solar">
+
+    <div class="section-title">☀ Solar Monitoring</div>
+
+    <div class="hero">
+        <div class="card-title">TOTAL PV POWER</div>
+        <div class="hero-power">3.42 kW</div>
+        <div class="small">Solar production currently</div>
+    </div>
+
+    <div class="grid2">
+        <div class="card">
+            <div class="card-title">PV VOLTAGE</div>
+            <div class="card-value yellow">365.2 V</div>
+        </div>
+        <div class="card">
+            <div class="card-title">PV CURRENT</div>
+            <div class="card-value green">9.36 A</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="section-title" style="margin-top:0">PV String 1</div>
+        <div class="detail-row"><span>Voltage</span><b>182.6 V</b></div>
+        <div class="detail-row"><span>Current</span><b>4.68 A</b></div>
+        <div class="detail-row"><span>Power</span><b>854 W</b></div>
+        <div class="detail-row"><span>Status</span><b class="green">ACTIVE</b></div>
+    </div>
+
+    <div class="card">
+        <div class="section-title" style="margin-top:0">PV String 2</div>
+        <div class="detail-row"><span>Voltage</span><b>182.6 V</b></div>
+        <div class="detail-row"><span>Current</span><b>4.68 A</b></div>
+        <div class="detail-row"><span>Power</span><b>854 W</b></div>
+        <div class="detail-row"><span>Status</span><b class="green">ACTIVE</b></div>
+    </div>
+
+    <div class="card">
+        <div class="section-title" style="margin-top:0">Solar Energy</div>
+        <div class="detail-row"><span>Today</span><b>18.6 kWh</b></div>
+        <div class="detail-row"><span>This Month</span><b>426.8 kWh</b></div>
+        <div class="detail-row"><span>This Year</span><b>4,281 kWh</b></div>
+        <div class="detail-row"><span>Lifetime</span><b>4,286 kWh</b></div>
+    </div>
+
+</div>
+
+<!-- ================= BATTERY PAGE ================= -->
+<div class="page" id="battery">
+
+    <div class="section-title">🔋 Battery Monitoring</div>
+
+    <div class="hero">
+        <div class="card-title">BATTERY STATE OF CHARGE</div>
+        <div class="hero-power">86%</div>
+        <div class="progress">
+            <div class="progress-fill" style="width:86%"></div>
+        </div>
+        <div class="small">Battery charging</div>
+    </div>
+
+    <div class="grid2">
+        <div class="card">
+            <div class="card-title">BATTERY VOLTAGE</div>
+            <div class="card-value green">52.4 V</div>
+        </div>
+        <div class="card">
+            <div class="card-title">BATTERY CURRENT</div>
+            <div class="card-value green">31.5 A</div>
+        </div>
+        <div class="card">
+            <div class="card-title">BATTERY POWER</div>
+            <div class="card-value">1.65 kW</div>
+        </div>
+        <div class="card">
+            <div class="card-title">TEMPERATURE</div>
+            <div class="card-value orange">31 °C</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="section-title" style="margin-top:0">Battery Details</div>
+        <div class="detail-row"><span>Status</span><b class="green">Charging</b></div>
+        <div class="detail-row"><span>Capacity</span><b>200 Ah</b></div>
+        <div class="detail-row"><span>Remaining Capacity</span><b>172 Ah</b></div>
+        <div class="detail-row"><span>SOH</span><b>—</b></div>
+        <div class="detail-row"><span>Charge Today</span><b>5.2 kWh</b></div>
+        <div class="detail-row"><span>Discharge Today</span><b>2.1 kWh</b></div>
+    </div>
+
+</div>
+
+<!-- ================= GRID PAGE ================= -->
+<div class="page" id="grid">
+
+    <div class="section-title">⚡ Grid Monitoring</div>
+
+    <div class="hero">
+        <div class="card-title">GRID STATUS</div>
+        <div class="hero-power blue">AVAILABLE</div>
+        <div class="small">Grid supply connected</div>
+    </div>
+
+    <div class="grid2">
+        <div class="card">
+            <div class="card-title">GRID VOLTAGE</div>
+            <div class="card-value blue">238 V</div>
+        </div>
+        <div class="card">
+            <div class="card-title">GRID FREQUENCY</div>
+            <div class="card-value blue">50.1 Hz</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="section-title" style="margin-top:0">Grid Parameters</div>
+        <div class="detail-row"><span>Voltage</span><b>238 V</b></div>
+        <div class="detail-row"><span>Current</span><b>2.1 A</b></div>
+        <div class="detail-row"><span>Power</span><b>0.49 kW</b></div>
+        <div class="detail-row"><span>Frequency</span><b>50.1 Hz</b></div>
+        <div class="detail-row"><span>Power Factor</span><b>0.98</b></div>
+        <div class="detail-row"><span>Status</span><b class="green">CONNECTED</b></div>
+    </div>
+
+    <div class="card">
+        <div class="section-title" style="margin-top:0">Grid Energy</div>
+        <div class="detail-row"><span>Import Today</span><b>2.8 kWh</b></div>
+        <div class="detail-row"><span>Export Today</span><b>6.4 kWh</b></div>
+        <div class="detail-row"><span>Total Import</span><b>1,820 kWh</b></div>
+        <div class="detail-row"><span>Total Export</span><b>2,460 kWh</b></div>
+    </div>
+
+</div>
+
+<!-- ================= LOAD PAGE ================= -->
+<div class="page" id="load">
+
+    <div class="section-title">🏠 Home Load Monitoring</div>
+
+    <div class="hero">
+        <div class="card-title">TOTAL HOME POWER</div>
+        <div class="hero-power orange">1.28 kW</div>
+        <div class="small">Current consumption</div>
+    </div>
+
+    <div class="grid2">
+        <div class="card">
+            <div class="card-title">LOAD VOLTAGE</div>
+            <div class="card-value">237 V</div>
+        </div>
+        <div class="card">
+            <div class="card-title">LOAD CURRENT</div>
+            <div class="card-value">5.4 A</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="section-title" style="margin-top:0">Load Parameters</div>
+        <div class="detail-row"><span>Current Power</span><b>1.28 kW</b></div>
+        <div class="detail-row"><span>Today's Energy</span><b>9.4 kWh</b></div>
+        <div class="detail-row"><span>Monthly Energy</span><b>282 kWh</b></div>
+        <div class="detail-row"><span>Total Energy</span><b>32,460 kWh</b></div>
+    </div>
+
+    <div class="card">
+        <div class="section-title" style="margin-top:0">Load Distribution</div>
+        <div class="detail-row"><span>💡 Lights</span><b>120 W</b></div>
+        <div class="detail-row"><span>🌀 Fans</span><b>260 W</b></div>
+        <div class="detail-row"><span>❄ Cooling</span><b>650 W</b></div>
+        <div class="detail-row"><span>🔌 Other</span><b>250 W</b></div>
+    </div>
+
+</div>
+
+<!-- ================= SETTINGS PAGE ================= -->
+<div class="page" id="settings">
+
+    <div class="section-title">⚙ Settings</div>
+
+    <div class="card">
+        <div class="section-title" style="margin-top:0">Monitoring Device</div>
+        <div class="detail-row"><span>Device Name</span><b>Solar Monitor 01</b></div>
+        <div class="detail-row"><span>Connection</span><b class="green">Wi-Fi Connected</b></div>
+        <div class="detail-row"><span>Signal</span><b>-48 dBm</b></div>
+        <div class="detail-row"><span>Firmware</span><b>v1.0.0</b></div>
+        <div class="detail-row"><span>Device Status</span><b class="green">ONLINE</b></div>
+    </div>
+
+    <div class="card">
+        <div class="section-title" style="margin-top:0">Alerts</div>
+
+        <div class="setting-row">
+            <span>Low Battery Alert</span>
+            <input class="toggle" type="checkbox" checked>
+        </div>
+
+        <div class="setting-row">
+            <span>Grid Failure Alert</span>
+            <input class="toggle" type="checkbox" checked>
+        </div>
+
+        <div class="setting-row">
+            <span>Inverter Fault Alert</span>
+            <input class="toggle" type="checkbox" checked>
+        </div>
+
+        <div class="setting-row">
+            <span>Overload Alert</span>
+            <input class="toggle" type="checkbox" checked>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="section-title" style="margin-top:0">System</div>
+
+        <div class="setting-row">
+            <span>Data Refresh</span>
+            <button class="refresh" onclick="refreshData()">Refresh</button>
+        </div>
+
+        <div class="setting-row">
+            <span>Last Update</span>
+            <b id="lastUpdate">Just now</b>
+        </div>
+
+        <div class="setting-row">
+            <span>Version</span>
+            <b>Solar Monitor v1.0</b>
+        </div>
+    </div>
+
+</div>
+
+<!-- ================= BOTTOM NAV ================= -->
+<div class="bottom-nav">
+
+    <button class="nav-btn active" onclick="showPage('home',this)">
+        <span class="nav-icon">⌂</span>Home
+    </button>
+
+    <button class="nav-btn" onclick="showPage('solar',this)">
+        <span class="nav-icon">☀</span>Solar
+    </button>
+
+    <button class="nav-btn" onclick="showPage('battery',this)">
+        <span class="nav-icon">🔋</span>Battery
+    </button>
+
+    <button class="nav-btn" onclick="showPage('grid',this)">
+        <span class="nav-icon">⚡</span>Grid
+    </button>
+
+    <button class="nav-btn" onclick="showPage('load',this)">
+        <span class="nav-icon">🏠</span>Load
+    </button>
+
+    <button class="nav-btn" onclick="showPage('settings',this)">
+        <span class="nav-icon">⚙</span>Settings
+    </button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
