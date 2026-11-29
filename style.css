@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080e19;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ecf3ff;
+}
+
+.app {
+    width: 100%;
+    max-width: 430px;
+    min-height: 100vh;
+    margin: auto;
+    background: #0b1422;
+    border: 1px solid #263449;
+    position: relative;
+    padding-bottom: 75px;
+}
+
+/* HEADER */
+.header {
+    padding: 14px 15px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand-small {
+    color: #b8c6da;
+    font-size: 9px;
+}
+
+.brand-name {
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 4px;
+}
+
+.online {
+    color: #56dfa2;
+    background: #12352b;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 9px;
+}
+
+/* PAGES */
+.page {
+    display: none;
+    padding: 5px 13px 15px;
+}
+
+.page.active {
+    display: block;
+}
+
+.section-title {
+    font-size: 13px;
+    font-weight: bold;
+    margin: 17px 0 10px;
+}
+
+/* CARDS */
+.card {
+    background: #172335;
+    border: 1px solid #293950;
+    border-radius: 13px;
+    padding: 12px;
+    margin-bottom: 9px;
+}
+
+.card-title {
+    font-size: 10px;
+    color: #a8bad1;
+}
+
+.card-value {
+    font-size: 21px;
+    font-weight: bold;
+    margin-top: 7px;
+}
+
+.small {
+    font-size: 9px;
+    color: #91a5bf;
+    margin-top: 5px;
+}
+
+.green { color: #43dfa0; }
+.blue { color: #61b7ff; }
+.orange { color: #ff9d62; }
+.yellow { color: #ffd25e; }
