@@ -1,3 +1,5 @@
+
+
 // NAVIGATION
 function showPage(pageId, button) {
 
@@ -34,5 +36,6 @@ function refreshData() {
 
     document.getElementById("lastUpdate").textContent = time;
 
-    alert("Solar monitoring data refreshed!");
+    console.log("Refresh requested");
 }
+
