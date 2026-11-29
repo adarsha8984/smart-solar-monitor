@@ -1,0 +1,39 @@
+{
+  "solarMonitor": {
+    "timestamp": "2026-11-29T18:00:00",
+    "inverter": {
+      "status": "RUNNING",
+      "total_generation_kwh": 12584.6
+    },
+    "solar": {
+      "voltage": 420.5,
+      "current": 12.8,
+      "power": 5382,
+      "today_kwh": 24.6,
+      "total_kwh": 12584.6
+    },
+    "battery": {
+      "voltage": 51.8,
+      "current": 18.5,
+      "power": 958,
+      "soc": 82,
+      "temperature": 32.5,
+      "status": "CHARGING"
+    },
+    "grid": {
+      "voltage": 231.5,
+      "current": 4.2,
+      "power": 972,
+      "frequency": 50.0,
+      "power_factor": 0.98,
+      "status": "AVAILABLE"
+    },
+    "load": {
+      "voltage": 230.2,
+      "current": 5.8,
+      "power": 1335,
+      "today_kwh": 12.4,
+      "status": "ON"
+    }
+  }
+}
